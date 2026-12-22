@@ -1,8 +1,8 @@
 
 
-# ✨ Clarte
+# Clarte
 
-Clarte is a custom interpreted programming language designed to be simple, readable, and beginner-friendly, while still having powerful features. It comes with its own desktop IDE built using Python, making it easy to write, run, and test code in one place.
+Clarte is a custom interpreted programming language made to be readable for beginners. It comes with its own desktop IDE, built in Python, where you write and run code in one window.
 
 ## 🌐 Project Links
 
@@ -13,7 +13,7 @@ Clarte is a custom interpreted programming language designed to be simple, reada
 
 Clarte was built to make coding feel more natural and less confusing, especially for beginners. The syntax is clean and readable, but still supports real programming concepts like functions, loops, and data structures.
 
-It’s not just a language — it’s a full environment with its own interpreter and IDE.
+Clarte ships with its own interpreter and IDE.
 
 ## ⚙️ Core Features
 
